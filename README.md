@@ -41,6 +41,8 @@ Files Structure:
 - Claude Sonnet 4.5 — zero-shot and few-shot
 - GPT-4o — zero-shot and few-shot
 
+[LLM results](https://drive.google.com/drive/folders/1kfC9k3dltS-4WAkme-JJ1SktTUnQ8PCS?usp=sharing)
+
 ### Dataset:
 
 - Original source: Phishing Email Detection Dataset (Kaggle)
@@ -79,6 +81,8 @@ Files Structure:
 | Claude Sonnet 4.5 | Few-shot | — | — | 0.751 | 0.959† | 0.959† |
 | GPT-4o | Zero-shot | — | — | 0.738 | 0.885 | 0.884 |
 | GPT-4o | Few-shot | — | — | 0.765 | 0.915 | 0.914 |
+
+[All models results](https://drive.google.com/drive/folders/1MOwzZ0JlqKpCVhuBovRCb5CdQ5BN29jq?usp=sharing)
 
 **Key finding:**
 - Attention is essential - non-attention models score Classification -F1 = 0.000
