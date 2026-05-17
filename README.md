@@ -42,15 +42,28 @@ Files Structure:
 - GPT-4o — zero-shot and few-shot
 
 ### Dataset:
+
 - Original source: Phishing Email Detection Dataset (Kaggle)
 - Localized to Arabic using Gemini 2.5 Flash Lite
-- 
+
 | Split | Total | Phishing | Safe |
 |-------|-------|----------|------|
 | Training (70%) | 12,196 | 4,561 | 7,635 |
 | Validation (15%) | 2,613 | 977 | 1,636 |
 | Test (15%) | 2,614 | 978 | 1,636 |
 | Total | 17,423 | 6,516 (37.4%) | 10,907 (62.6%) |
+
+[Datasets_uploaded_on_drive](https://drive.google.com/drive/folders/1BHwEYaRg5tsZ-vaT2sWheulwWEWpZ4PU?usp=sharing)
+
+**Datasets files:**
+
+**0. Original_Dataset** The raw English phishing email dataset downloaded from Kaggle - 18,650 emails labeled as phishing or safe, unprocessed.
+
+**1. cleaned_phishing_email:** The dataset after cleaning — HTML removed, duplicates dropped, URLs/emails/IPs replaced with placeholders. Reduced to 17,524 rows.
+
+**2. translated_cleaned_phishing_email.csv:** The cleaned dataset after Arabic localization using Gemini - each email rewritten in culturally authentic Arabic with phishing tactics preserved.
+
+**3. training_ready_translated_cleaned_phishing_email:** The final dataset ready for model training - structured two-line target (التصنيف/السبب) added, ERROR rows removed, only three columns kept (Translated Text, Reason, Label).
 
 ### Key Results:
 | Model | Embedding | BLEU | ROUGE-L | BERTScore | Cls-F1 | Cls-Acc |
